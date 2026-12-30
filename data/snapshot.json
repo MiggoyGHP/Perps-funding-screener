@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:53:52.946Z",
+  "generatedAt": "2026-12-30T00:45:09.279Z",
   "source": "snapshot",
   "errors": {
     "binance": "451  from https://fapi.binance.com/fapi/v1/premiumIndex",
@@ -13,16 +13,16 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.00001533",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "-0.00000024",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "0.0000019082",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "-0.0000519711",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
@@ -30,7 +30,7 @@
             "BybitPerp",
             {
               "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -43,23 +43,23 @@
             "BinPerp",
             {
               "fundingRate": "0.0",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "-0.0000087541",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "-0.0000098801",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
           [
             "BybitPerp",
             {
-              "fundingRate": "-0.00001743",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "-0.00016987",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -71,8 +71,8 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.00004871",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
@@ -80,15 +80,15 @@
             "HlPerp",
             {
               "fundingRate": "0.0000125",
-              "nextFundingTime": 1798567200000,
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
           [
             "BybitPerp",
             {
-              "fundingRate": "0.00005516",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.00002108",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -100,24 +100,24 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.00007608",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.0001",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "0.0000016923",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "0.0000014462",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
           [
             "BybitPerp",
             {
-              "fundingRate": "0.0000462",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.0001",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -129,24 +129,24 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.00003492",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "-0.0000377",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "0.0000029036",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "0.0000044939",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
           [
             "BybitPerp",
             {
-              "fundingRate": "0.00005004",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "-0.00001266",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -162,8 +162,8 @@
           [
             "HlPerp",
             {
-              "fundingRate": "-0.0000224186",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "-0.0000012431",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
@@ -179,16 +179,16 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.00009625",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.0001",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "0.0000109129",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "0.0000125",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
@@ -196,7 +196,7 @@
             "BybitPerp",
             {
               "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -209,7 +209,7 @@
             "BinPerp",
             {
               "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
@@ -217,7 +217,7 @@
             "HlPerp",
             {
               "fundingRate": "0.0000125",
-              "nextFundingTime": 1798567200000,
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
@@ -225,7 +225,7 @@
             "BybitPerp",
             {
               "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -237,16 +237,16 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.00000276",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.00008161",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "0.0000121903",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "0.0000125",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
@@ -254,7 +254,7 @@
             "BybitPerp",
             {
               "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -266,16 +266,16 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.000051",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.00007885",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "-0.0000003701",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "0.0000125",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
@@ -283,7 +283,7 @@
             "BybitPerp",
             {
               "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -295,16 +295,16 @@
           [
             "BinPerp",
             {
-              "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "fundingRate": "0.00008125",
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ],
           [
             "HlPerp",
             {
-              "fundingRate": "-0.0000005579",
-              "nextFundingTime": 1798567200000,
+              "fundingRate": "-0.0000029739",
+              "nextFundingTime": 1798588800000,
               "fundingIntervalHours": 1
             }
           ],
@@ -312,7 +312,7 @@
             "BybitPerp",
             {
               "fundingRate": "0.0001",
-              "nextFundingTime": 1798588800000,
+              "nextFundingTime": 1798617600000,
               "fundingIntervalHours": 8
             }
           ]
@@ -337,18 +337,18 @@
       [
         {
           "funding": "0.00000625",
-          "openInterest": "1137202.1819999996",
-          "prevDayPx": "79.782",
-          "dayNtlVlm": "23891478.0036979988",
-          "premium": "0.0002973554",
-          "oraclePx": "79.03",
-          "markPx": "79.049",
-          "midPx": "79.055",
+          "openInterest": "1159035.8540000001",
+          "prevDayPx": "80.096",
+          "dayNtlVlm": "26678292.0416550003",
+          "premium": "0.0003367859",
+          "oraclePx": "78.685",
+          "markPx": "78.704",
+          "midPx": "78.711",
           "impactPxs": [
-            "79.051",
-            "79.056"
+            "78.71",
+            "78.713"
           ],
-          "dayBaseVlm": "297935.7659999998"
+          "dayBaseVlm": "334041.4710000001"
         }
       ]
     ]
@@ -358,52 +358,37 @@
   "hlCrossCheck": {
     "endpoint": "metaAndAssetCtxs",
     "checked": 11,
-    "confirmed": 2,
+    "confirmed": 5,
     "divergences": [
       {
         "coin": "AVAX",
-        "predictedFundings": "0.0000019082",
-        "metaAndAssetCtxs": "0.0000018546"
+        "predictedFundings": "-0.0000519711",
+        "metaAndAssetCtxs": "-0.0000521453"
       },
       {
         "coin": "BNB",
-        "predictedFundings": "-0.0000087541",
-        "metaAndAssetCtxs": "-0.0000087697"
+        "predictedFundings": "-0.0000098801",
+        "metaAndAssetCtxs": "-0.0000098026"
       },
       {
         "coin": "DOGE",
-        "predictedFundings": "0.0000016923",
-        "metaAndAssetCtxs": "0.000001801"
+        "predictedFundings": "0.0000014462",
+        "metaAndAssetCtxs": "0.0000013659"
       },
       {
         "coin": "ETH",
-        "predictedFundings": "0.0000029036",
-        "metaAndAssetCtxs": "0.0000028573"
+        "predictedFundings": "0.0000044939",
+        "metaAndAssetCtxs": "0.0000046036"
       },
       {
         "coin": "HYPE",
-        "predictedFundings": "-0.0000224186",
-        "metaAndAssetCtxs": "-0.0000220857"
-      },
-      {
-        "coin": "LINK",
-        "predictedFundings": "0.0000109129",
-        "metaAndAssetCtxs": "0.0000110661"
-      },
-      {
-        "coin": "SOL",
-        "predictedFundings": "0.0000121903",
-        "metaAndAssetCtxs": "0.0000123773"
-      },
-      {
-        "coin": "SUI",
-        "predictedFundings": "-0.0000003701",
-        "metaAndAssetCtxs": "-0.0000004538"
+        "predictedFundings": "-0.0000012431",
+        "metaAndAssetCtxs": "-0.000001503"
       },
       {
         "coin": "XRP",
-        "predictedFundings": "-0.0000005579",
-        "metaAndAssetCtxs": "-0.0000005649"
+        "predictedFundings": "-0.0000029739",
+        "metaAndAssetCtxs": "-0.0000028516"
       }
     ],
     "floorSuspects": []
